@@ -16,6 +16,6 @@ Aeronautical engineer with a background in investment banking. Co-founder and CE
 
 ### Background
 
-BAE Systems → Rolls-Royce → GKN Aerospace → Baker Hughes, with about 15 years on hydrogen aviation concepts along the way.
+BAE Systems (Airbus) → Rolls-Royce → GKN Aerospace → Baker Hughes, with about 15 years on hydrogen aviation concepts along the way.
 
 📫 [LinkedIn](https://www.linkedin.com/in/paulperera) · [hyflux.aero](https://hyflux.aero)
